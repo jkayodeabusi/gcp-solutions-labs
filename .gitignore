@@ -1,0 +1,19 @@
+# Terraform working files and state (state holds secrets, e.g. the VPN shared secret)
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+*.tfplan
+
+# Lock files are platform-specific; Infrastructure Manager builds its own on Linux
+.terraform.lock.hcl
+
+# Real inputs: only the *.tfvars.example files are committed
+*.tfvars
+*.tfvars.json
+!*.tfvars.example
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json

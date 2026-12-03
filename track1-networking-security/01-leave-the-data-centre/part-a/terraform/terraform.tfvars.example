@@ -1,0 +1,24 @@
+# Copy to terraform.tfvars (plain Terraform) or pass with --inputs-file (Infrastructure Manager).
+# terraform.tfvars is git-ignored: never commit real IDs.
+
+project_id = "your-lab-project-id"
+region     = "us-central1"
+zone       = "us-central1-a"
+prefix     = "logi"
+
+# The Infrastructure Manager service account (see deploy.md)
+deployer_member = "serviceAccount:im-t101@your-lab-project-id.iam.gserviceaccount.com"
+
+# --- Project-only mode (default): no organization needed -----------------------------------------
+enable_org_resources = false
+enable_org_policies  = false # true if your project sits inside an organization and you hold Organization Policy Administrator
+
+# --- Org mode: the full Act 1 build ----------------------------------------------------------------
+# enable_org_resources = true
+# org_id               = "123456789012"
+# parent_folder_id     = ""                       # optional: build the lab folder under this folder
+# billing_account      = "XXXXXX-XXXXXX-XXXXXX"
+# prod_folder_admins   = ["group:prod-team@example.com"]
+# network_user_members = ["group:prod-team@example.com"]
+
+allowed_locations = ["in:us-locations"]

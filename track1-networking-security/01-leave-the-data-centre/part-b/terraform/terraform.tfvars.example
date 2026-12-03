@@ -1,0 +1,22 @@
+# Copy to terraform.tfvars (plain Terraform) or pass with --inputs-file (Infrastructure Manager).
+# The first values come from Part A's outputs. terraform.tfvars is git-ignored: never commit real IDs.
+
+host_project_id     = "your-lab-project-id" # Part A output host_project_id
+workload_project_id = ""                    # Part A output workload_project_id (org mode); empty = host
+prefix              = "logi"                # same as Part A
+region              = "us-central1"
+zone                = "us-central1-a"
+
+enable_org_resources = false # same as Part A
+# org_id             = "123456789012"
+
+deployer_member = "serviceAccount:im-t101@your-lab-project-id.iam.gserviceaccount.com"
+
+# --- Break-its (see verify.md) -----------------------------------------------------------------------
+gpu_subnet_private_google_access = true  # Act 3: false = the night it broke
+vpn_tunnels                      = 2     # mini break-it: 1 = the depot's single tunnel (no SLA)
+simulate_onprem_router_reboot    = false # mini break-it: true = on-prem BGP session 0 goes down
+
+# --- PAID / quota (default off; read the banners in the .tf files first) -----------------------------
+enable_gpu                  = false
+enable_partner_interconnect = false
