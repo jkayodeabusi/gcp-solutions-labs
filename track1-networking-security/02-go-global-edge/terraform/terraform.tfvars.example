@@ -1,0 +1,32 @@
+# Copy to ../t102.tfvars (outside this folder) and pass it with --inputs-file (Infrastructure Manager),
+# or copy to terraform.tfvars for plain Terraform. *.tfvars is git-ignored: never commit real IDs.
+
+project_id = "your-lab-project-id"
+prefix     = "shop"
+
+# Part A = act 1, Part B = act 2 (re-apply the same deployment)
+act = 1
+
+region_a = "us-central1"
+zone_a   = "us-central1-b"
+region_b = "asia-southeast1"
+zone_b   = "asia-southeast1-b"
+
+# Cloud DNS: the cut-over
+dns_name          = "store-t102.example.com." # or the domain you registered with Cloud Domains
+old_storefront_ip = "203.0.113.10"
+new_weight        = 5 # then 25, then 100
+dns_ttl           = 30
+
+# Cloud Load Balancing: the one setting
+max_rate_per_endpoint = 2
+https_domain          = "" # e.g. "www.store.example.com" once its A record points at lb_ip
+
+# Act 3. Turn it off again when verify.md is done.
+break_it = false
+
+# PAID / QUOTA and gated items (all off by default)
+enable_gpu                = false
+enable_service_extensions = false
+wasm_plugin_image         = ""
+enable_media_cdn          = false

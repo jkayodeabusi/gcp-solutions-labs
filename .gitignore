@@ -17,3 +17,6 @@ override.tf
 override.tf.json
 *_override.tf
 *_override.tf.json
+
+# Built by the archive provider during plan/apply (T1-02 assistant function zip)
+**/.build/
