@@ -1,0 +1,21 @@
+# Copy to ../t103.tfvars (outside this folder) and fill in. Never commit the real file.
+project_id = "your-lab-project-id"
+act        = 1     # 1 = Act 1. Re-apply with 2 for Act 2.
+break_it   = false # true replays Act 3 (checkout limit keyed on IP, no token check). Set back to false after.
+prefix     = "shop"
+region     = "us-central1"
+
+# Certificate Manager: a hostname in a DNS zone you control, or "" for plain HTTP on the IP.
+domain = ""
+
+# Cloud Armor
+waf_preview         = true # preview first; false once the logs show no false positives
+waf_sensitivity     = 1
+site_rate_limit     = 120 # requests per minute per client, whole site
+checkout_rate_limit = 10  # requests per minute per client at /checkout, then a ban
+ban_seconds         = 300
+min_human_score     = 0.5
+
+# PAID: leave false unless you've enrolled (see the guide's Licences and costs)
+enable_armor_enterprise = false
+enable_apigee           = false

@@ -15,7 +15,8 @@ console click-through for every step.
 |---|---|---|---|---|
 | T1·01 | [Leave the data centre](track1-networking-security/01-leave-the-data-centre/) | Resource Manager, Organization Policy Service, VPC & Shared VPC, Cloud NGFW Essentials, Cloud Router, Cloud NAT, Private Google Access, Serverless VPC access, Cloud Interconnect, Cloud VPN (HA VPN), Network Connectivity Center | Part A + Part B | Built, not yet test-deployed |
 | T1·02 | [Go global and deliver at the edge](track1-networking-security/02-go-global-edge/) | Cloud Domains, Cloud DNS, Cloud Load Balancing, NEGs, Network Service Tiers, Cloud CDN, Media CDN, Service Extensions, CDN Interconnect (explain only) | One deployment, `act = 1` then `act = 2` | Built, not yet test-deployed |
-| T1·03 | Coming next | | | |
+| T1·03 | [Defend the storefront and its APIs](track1-networking-security/03-defend-the-storefront/) | Certificate Manager, Cloud Armor (WAF, rate limiting, bot management, Adaptive Protection), Google Cloud Fraud Defense (reCAPTCHA), Identity Platform, Apigee Advanced API Security, Web Risk | One deployment, `act = 1` then `act = 2` | Built, not yet test-deployed |
+| T1·04 | Coming next | | | |
 
 ## Track 2 · DevOps / DevSecOps (7 episodes)
 
