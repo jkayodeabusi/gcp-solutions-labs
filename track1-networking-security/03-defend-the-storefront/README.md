@@ -4,7 +4,7 @@ Track 1 · Networking & Security · Episode 3 of 10 · SecureTechWithJKA
 
 ## 1. Watch first
 
-▶ **Video:** [VIDEO LINK]
+▶ **Video:** https://youtu.be/yngx0fSqWZc?si=YiXTnpjvTMXtlnCD
 
 Nine a.m., a retailer opens its holiday sale: forty thousand requests a second, then two point one million. Within the
 hour come a flood, bots buying the stock, stolen passwords, scrapers on the price API, and a poisoned link pasted into
