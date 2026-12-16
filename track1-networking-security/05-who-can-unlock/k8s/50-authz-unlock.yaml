@@ -1,0 +1,23 @@
+# 50 · Hop 2 · Cloud Service Mesh authorization: encrypted isn't the same as allowed. Every caller now proves who it
+# is (mTLS), and this policy says who may call unlock: only remote-commands, only POST /unlock.
+# Act 3 deletes this one object, and a compromised telemetry, with a perfectly valid certificate, unlocks cars.
+#
+# The principal is the caller's Kubernetes service account from its mesh certificate:
+# <trust domain>/ns/<namespace>/sa/<service account>. The leading * matches the trust domain (PROJECT_ID.svc.id.goog).
+apiVersion: security.istio.io/v1
+kind: AuthorizationPolicy
+metadata:
+  name: unlock-only-remote-commands
+  namespace: fleet
+spec:
+  selector:
+    matchLabels: {app: unlock}
+  action: ALLOW
+  rules:
+    - from:
+        - source:
+            principals: ["*/ns/fleet/sa/remote-commands"]
+      to:
+        - operation:
+            methods: ["POST"]
+            paths: ["/unlock", "/unlock/*"]

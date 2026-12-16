@@ -1,0 +1,8 @@
+# 00 · The platform namespace. The label turns on Cloud Service Mesh sidecar injection (managed control plane).
+# Without enable_service_mesh the label does nothing, and the mesh steps (40-60) won't apply.
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: fleet
+  labels:
+    istio-injection: enabled

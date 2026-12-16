@@ -1,0 +1,38 @@
+# 60 · Hop 3 · Mesh timeouts, retries and outlier detection: the fuse box. The assistant's maps tool is slow (here a
+# 5-second delay is injected for every call). Without a timeout, every caller waits; with three retries across three
+# services, one slow call can turn into 27. THE ONE SETTING: a timeout and capped retries on every call to a tool.
+apiVersion: networking.istio.io/v1
+kind: VirtualService
+metadata:
+  name: maps
+  namespace: fleet
+spec:
+  hosts: [maps]
+  http:
+    - fault:
+        delay:
+          percentage: {value: 100}
+          fixedDelay: 5s
+      timeout: 2s
+      retries:
+        attempts: 1
+        perTryTimeout: 1s
+        retryOn: 5xx,gateway-error,connect-failure
+      route:
+        - destination:
+            host: maps
+---
+# Outlier detection: a maps pod that keeps failing is taken out of rotation for a while.
+apiVersion: networking.istio.io/v1
+kind: DestinationRule
+metadata:
+  name: maps
+  namespace: fleet
+spec:
+  host: maps
+  trafficPolicy:
+    outlierDetection:
+      consecutive5xxErrors: 3
+      interval: 10s
+      baseEjectionTime: 30s
+      maxEjectionPercent: 100

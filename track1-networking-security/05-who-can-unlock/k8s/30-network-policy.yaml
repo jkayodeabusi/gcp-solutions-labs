@@ -1,0 +1,78 @@
+# 30 · Hop 4 · GKE Dataplane V2 network policies: the fire doors. eBPF in the kernel drops what isn't allowed, and
+# logs it. These are coarse on purpose (by label and port). The mesh (40-50) decides by identity.
+
+# Nothing reaches any pod in the namespace unless a policy below allows it.
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: default-deny-ingress
+  namespace: fleet
+spec:
+  podSelector: {}
+  policyTypes: [Ingress]
+---
+# THE ONE SETTING: unlock only accepts traffic from platform-tier pods. The assistant (tier: ai) can't even open a
+# connection to it. Telemetry is platform tier, so the network allows it: stopping a compromised telemetry is the
+# mesh's job (50-authz-unlock.yaml).
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: unlock-from-platform
+  namespace: fleet
+spec:
+  podSelector:
+    matchLabels: {app: unlock}
+  policyTypes: [Ingress]
+  ingress:
+    - from:
+        - podSelector:
+            matchLabels: {tier: platform}
+      ports:
+        - port: 8080
+---
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: maps-from-assistant
+  namespace: fleet
+spec:
+  podSelector:
+    matchLabels: {app: maps}
+  policyTypes: [Ingress]
+  ingress:
+    - from:
+        - podSelector:
+            matchLabels: {app: assistant}
+      ports:
+        - port: 8080
+---
+# remote-commands is the only service published through the Gateway: allow Google's load balancer and health checks.
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: remote-commands-from-lb
+  namespace: fleet
+spec:
+  podSelector:
+    matchLabels: {app: remote-commands}
+  policyTypes: [Ingress]
+  ingress:
+    - from:
+        - ipBlock: {cidr: 35.191.0.0/16}
+        - ipBlock: {cidr: 130.211.0.0/22}
+      ports:
+        - port: 8080
+---
+# Log every denied connection to Cloud Logging (Dataplane V2 network policy logging).
+apiVersion: networking.gke.io/v1alpha1
+kind: NetworkLogging
+metadata:
+  name: default
+spec:
+  cluster:
+    allow:
+      log: false
+      delegate: false
+    deny:
+      log: true
+      delegate: false

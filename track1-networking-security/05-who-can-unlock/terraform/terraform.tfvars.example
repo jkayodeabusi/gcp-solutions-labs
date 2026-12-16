@@ -1,0 +1,17 @@
+# Copy to ../t105.tfvars (outside this folder) and fill in. Never commit the real file.
+project_id    = "your-lab-project-id"
+act           = 1 # 1 = Act 1. Re-apply with 2 for Act 2 (the partner path).
+prefix        = "fleet"
+region        = "europe-west1"
+zone          = "europe-west1-b"
+k8s_namespace = "fleet" # must match ../k8s
+
+# PAID: Cloud Service Mesh is billed per client (pod with a sidecar). The episode's core needs it, so most students
+# turn it on. Set it BEFORE the first apply: the fleet default applies to clusters created after it.
+enable_service_mesh = false
+
+# PAID: CA Service pool + root CA (DevOps tier). Delete the same day.
+enable_cas = false
+
+# Act 2: partner projects allowed to connect (empty = this project only)
+partner_project_accept = []

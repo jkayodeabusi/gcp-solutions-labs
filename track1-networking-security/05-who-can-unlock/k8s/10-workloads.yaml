@@ -1,0 +1,228 @@
+# 10 · The platform's services (stage props). Each has its own Kubernetes service account: that is its identity in
+# the mesh (mTLS certificate) and in IAM (Workload Identity Federation for GKE). The three callers also carry a
+# "caller" container with gcloud and curl, so you can test from inside each identity.
+---
+# remote-commands: Takes the driver's lock/unlock from the phone app (through the Gateway) and calls unlock.
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: remote-commands
+  namespace: fleet
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: remote-commands
+  namespace: fleet
+  labels: {app: remote-commands}
+spec:
+  selector: {app: remote-commands}
+  ports:
+    - name: http
+      port: 8080
+      targetPort: 8080
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: remote-commands
+  namespace: fleet
+spec:
+  replicas: 1
+  selector:
+    matchLabels: {app: remote-commands}
+  template:
+    metadata:
+      labels: {app: remote-commands, tier: platform}
+    spec:
+      serviceAccountName: remote-commands
+      containers:
+        - name: app
+          image: us-docker.pkg.dev/google-samples/containers/gke/hello-app:1.0
+          ports:
+            - containerPort: 8080
+          resources:
+            requests: {cpu: 100m, memory: 128Mi}
+        - name: caller
+          image: gcr.io/google.com/cloudsdktool/google-cloud-cli:slim
+          command: ["sleep", "infinity"]
+          resources:
+            requests: {cpu: 100m, memory: 256Mi}
+---
+# telemetry: Reads messages from 2 million cars and publishes them to Pub/Sub. The service the attacker compromises.
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: telemetry
+  namespace: fleet
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: telemetry
+  namespace: fleet
+  labels: {app: telemetry}
+spec:
+  selector: {app: telemetry}
+  ports:
+    - name: http
+      port: 8080
+      targetPort: 8080
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: telemetry
+  namespace: fleet
+spec:
+  replicas: 1
+  selector:
+    matchLabels: {app: telemetry}
+  template:
+    metadata:
+      labels: {app: telemetry, tier: platform}
+    spec:
+      serviceAccountName: telemetry
+      containers:
+        - name: app
+          image: us-docker.pkg.dev/google-samples/containers/gke/hello-app:1.0
+          ports:
+            - containerPort: 8080
+          resources:
+            requests: {cpu: 100m, memory: 128Mi}
+        - name: caller
+          image: gcr.io/google.com/cloudsdktool/google-cloud-cli:slim
+          command: ["sleep", "infinity"]
+          resources:
+            requests: {cpu: 100m, memory: 256Mi}
+---
+# assistant: The in-car AI assistant: a new caller. It may ask (maps), never act (unlock).
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: assistant
+  namespace: fleet
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: assistant
+  namespace: fleet
+  labels: {app: assistant}
+spec:
+  selector: {app: assistant}
+  ports:
+    - name: http
+      port: 8080
+      targetPort: 8080
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: assistant
+  namespace: fleet
+spec:
+  replicas: 1
+  selector:
+    matchLabels: {app: assistant}
+  template:
+    metadata:
+      labels: {app: assistant, tier: ai}
+    spec:
+      serviceAccountName: assistant
+      containers:
+        - name: app
+          image: us-docker.pkg.dev/google-samples/containers/gke/hello-app:1.0
+          ports:
+            - containerPort: 8080
+          resources:
+            requests: {cpu: 100m, memory: 128Mi}
+        - name: caller
+          image: gcr.io/google.com/cloudsdktool/google-cloud-cli:slim
+          command: ["sleep", "infinity"]
+          resources:
+            requests: {cpu: 100m, memory: 256Mi}
+---
+# unlock: Sends the unlock command to the car. The service everyone wants to reach.
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: unlock
+  namespace: fleet
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: unlock
+  namespace: fleet
+  labels: {app: unlock}
+spec:
+  selector: {app: unlock}
+  ports:
+    - name: http
+      port: 8080
+      targetPort: 8080
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: unlock
+  namespace: fleet
+spec:
+  replicas: 1
+  selector:
+    matchLabels: {app: unlock}
+  template:
+    metadata:
+      labels: {app: unlock, tier: core}
+    spec:
+      serviceAccountName: unlock
+      containers:
+        - name: app
+          image: us-docker.pkg.dev/google-samples/containers/gke/hello-app:1.0
+          ports:
+            - containerPort: 8080
+          resources:
+            requests: {cpu: 100m, memory: 128Mi}
+---
+# maps: The assistant's maps tool. Slow on purpose in the resilience test.
+apiVersion: v1
+kind: ServiceAccount
+metadata:
+  name: maps
+  namespace: fleet
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: maps
+  namespace: fleet
+  labels: {app: maps}
+spec:
+  selector: {app: maps}
+  ports:
+    - name: http
+      port: 8080
+      targetPort: 8080
+---
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: maps
+  namespace: fleet
+spec:
+  replicas: 1
+  selector:
+    matchLabels: {app: maps}
+  template:
+    metadata:
+      labels: {app: maps, tier: tools}
+    spec:
+      serviceAccountName: maps
+      containers:
+        - name: app
+          image: us-docker.pkg.dev/google-samples/containers/gke/hello-app:1.0
+          ports:
+            - containerPort: 8080
+          resources:
+            requests: {cpu: 100m, memory: 128Mi}

@@ -1,0 +1,41 @@
+# Copy to ../t104.tfvars (outside this folder) and fill in. Never commit the real file.
+project_id   = "your-lab-project-id"
+act          = 1     # 1 = Act 1. Re-apply with 2 for Act 2.
+break_it     = false # true adds a public copy of the invoice app with no IAP (Act 3). Set back to false after.
+break_it_ssh = false # true turns OS Login off and adds contractor_ssh_public_key project-wide (mini break-it).
+prefix       = "site"
+region       = "europe-west2"
+zone         = "europe-west2-a"
+
+# Identity-Aware Proxy: who may open the invoice app
+app_users = ["user:you@example.com"]
+
+# OS Login: who may SSH to the site-ops VM
+ssh_users = ["user:you@example.com"]
+
+# Mini break-it only: a PUBLIC key you made for this test (ssh-keygen -t ed25519 -f contractor-test)
+contractor_ssh_public_key = ""
+
+# Organization resources (access levels, workforce pool, requireOsLogin policy). false = project-only lab.
+enable_org_resources = false
+org_id               = ""
+access_policy_id     = ""
+allowed_regions      = ["GB", "IE", "DE"]
+
+# PAID: leave false unless you've started the Chrome Enterprise Premium trial (see the guide)
+enable_device_posture = false
+
+# Act 2 · Workforce Identity Federation: the subcontractor's OIDC provider ("" = pool only, add the provider in the console)
+subcontractor_issuer_uri = ""
+subcontractor_client_id  = ""
+subcontractor_group      = "site-crew"
+
+# Act 2 · Privileged Access Manager
+pam_requesters   = ["user:you@example.com"]
+pam_approvers    = [] # another person; empty = no approval step
+pam_max_duration = "3600s"
+
+# Act 2 · PAID: Managed Microsoft AD (about 60 minutes to create, billed per hour: delete the same day)
+enable_managed_ad = false
+ad_domain_name    = "ad.site-lab.internal"
+ad_reserved_range = "10.40.8.0/24"

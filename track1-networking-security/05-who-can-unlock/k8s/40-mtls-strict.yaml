@@ -1,0 +1,26 @@
+# 40 · Hop 2 · Cloud Service Mesh: show ID at every door. Auto mTLS is on by default, but in PERMISSIVE mode
+# plain-text calls still get through. THE ONE SETTING: STRICT for the whole namespace.
+apiVersion: security.istio.io/v1
+kind: PeerAuthentication
+metadata:
+  name: default
+  namespace: fleet
+spec:
+  mtls:
+    mode: STRICT
+---
+# One honest exception: Google's load balancer (the Gateway) isn't a mesh member, so remote-commands accepts plain
+# text on its port. Network policy (30) allows only the load balancer's ranges there.
+apiVersion: security.istio.io/v1
+kind: PeerAuthentication
+metadata:
+  name: remote-commands-from-gateway
+  namespace: fleet
+spec:
+  selector:
+    matchLabels: {app: remote-commands}
+  mtls:
+    mode: STRICT
+  portLevelMtls:
+    8080:
+      mode: PERMISSIVE
