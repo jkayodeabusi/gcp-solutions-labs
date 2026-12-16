@@ -16,6 +16,8 @@ composite. Every control in it is real.)
 
 ![The whole journey from the episode: one request, every service](img/solution-board.png)
 
+**Architecture:** [interactive solution report](https://jkayodeabusi.github.io/gcp-solutions-labs/track1-networking-security/05-who-can-unlock/architecture/solution-report.html) (play the request, step through the acts, break it, click any service) · [text diagram](architecture/diagram.md) · [written report](architecture/solution-report.md) · [design decision](architecture/adr-001-authorize-by-identity-in-the-mesh.md) · [threat notes](architecture/threat-notes.md)
+
 - **Act 1** follows a driver's unlock from the phone to the car. Gateway API on GKE is the only way in (the
   dispatcher). Cloud Service Mesh makes every service show ID at every door (mTLS) and says who may call what
   (authorization policy). CA Service can be the passport office behind those IDs. Mesh timeouts, retries and outlier

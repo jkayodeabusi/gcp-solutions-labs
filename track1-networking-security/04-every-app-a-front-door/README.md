@@ -15,6 +15,8 @@ gives every one the same front door. (The company is a composite. Every control 
 
 ![The decision path from the episode: six forks, six right turns](img/solution-board.png)
 
+**Architecture:** [interactive solution report](https://jkayodeabusi.github.io/gcp-solutions-labs/track1-networking-security/04-every-app-a-front-door/architecture/solution-report.html) (play the request, step through the acts, break it, click any service) · [text diagram](architecture/diagram.md) · [written report](architecture/solution-report.md) · [design decision](architecture/adr-001-iap-on-every-app.md) · [threat notes](architecture/threat-notes.md)
+
 Every request to every app takes the same path, the **decision path**:
 - **Act 1:** Identity-Aware Proxy sits in front of the app and asks *who is this, and are they allowed in?* on every
   request (the reception desk). Cloud Identity with 2-Step Verification and Titan Security Keys proves the person is

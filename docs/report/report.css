@@ -1,0 +1,61 @@
+/* GCP Solutions Labs · shared interactive solution report (one engine, data per lab). SecureTechWithJKA. */
+:root{--ink:#0B1F3A;--muted:#5A6B80;--line:#D5DEE8;--panel:#F4F7FA;--bg:#fff;--ok:#2F6FA8;--okl:#7FB3D5;--bad:#E0245E;--prop:#8A97A8;--ref:#9AA7B6}
+*{box-sizing:border-box}
+body{margin:0;font-family:"IBM Plex Sans",Arial,Helvetica,sans-serif;color:var(--ink);background:var(--bg)}
+.mono{font-family:"IBM Plex Mono",Consolas,monospace}
+header{padding:18px 24px 10px;background:var(--ink);color:#fff}
+header .kick{font:600 11px "IBM Plex Mono",monospace;letter-spacing:.12em;color:var(--okl);text-transform:uppercase}
+header h1{font-size:21px;margin:4px 0}
+header p{margin:0;color:#C9D6E2;font-size:13px;max-width:1100px}
+header .status{display:inline-block;margin-top:8px;font-size:11.5px;padding:2px 9px;border:1px solid #39577A;border-radius:10px;color:#C9D6E2}
+.bar{display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:8px 24px;border-bottom:1px solid var(--line);background:var(--panel)}
+.bar span{font-size:11.5px;color:var(--muted);margin:0 2px 0 6px;text-transform:uppercase;letter-spacing:.06em}
+button{font:inherit;font-size:12.5px;padding:5px 11px;border:1px solid var(--line);background:#fff;border-radius:6px;cursor:pointer;color:var(--ink)}
+button:hover{border-color:var(--okl)}
+button[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+button.break{border-color:var(--bad);color:var(--bad)}
+button.break[aria-pressed=true]{background:var(--bad);color:#fff}
+main{display:grid;grid-template-columns:minmax(0,1fr) 340px}
+#stage{padding:10px 14px;overflow:auto}
+#diagram{width:100%;height:auto;min-width:920px;display:block}
+aside{border-left:1px solid var(--line);padding:16px;background:var(--panel);font-size:13px;line-height:1.5}
+aside h2{font-size:16px;margin:0 0 4px}
+aside h3{font-size:11px;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin:14px 0 3px}
+aside dl{margin:0}aside dt{font-weight:600;margin-top:8px;font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}aside dd{margin:2px 0 0}
+aside .step{font:600 11px "IBM Plex Mono",monospace;color:var(--bad)}
+#legend{display:flex;flex-wrap:wrap;gap:14px;padding:4px 24px 10px;font-size:12px;color:var(--muted)}
+#legend i{display:inline-block;width:22px;height:0;border-top:3px solid;vertical-align:middle;margin-right:6px}
+section{padding:6px 24px 18px}
+section h2{font-size:15px;margin:14px 0 8px}
+table{border-collapse:collapse;width:100%;font-size:12.5px}
+th,td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
+th{background:var(--panel);font-weight:600}
+tr.on td{background:#EAF2FA}
+footer{padding:12px 24px 24px;font-size:12px;color:var(--muted)}
+/* diagram */
+.zone rect{fill:#F7FAFD;stroke:var(--line);stroke-width:1.5}
+.zone.dashed rect{stroke-dasharray:6 5;fill:none}
+.zone.danger rect{fill:#FFF5F8;stroke:#F3B3C6;stroke-dasharray:6 5}
+.zone text{font:600 11px "IBM Plex Mono",monospace;fill:var(--muted);letter-spacing:.08em}
+.node{cursor:pointer;transition:opacity .25s}
+.node rect.box{fill:#fff;stroke:var(--line);stroke-width:1.5;rx:9}
+.node rect.bar{rx:2}
+.node.home rect.box{stroke:#9CC0DE}
+.node.prop rect.box{fill:#F8FAFC}
+.node.ref rect.box{stroke-dasharray:4 3}
+.node.attack rect.box{fill:#FFF0F4;stroke:#F05A86}
+.node.sel rect.box{stroke:var(--ink);stroke-width:2.5}
+.node.pulse rect.box{stroke:var(--ok);stroke-width:3}
+.node.off rect.box{stroke:var(--bad);stroke-dasharray:5 4;fill:#FFF5F8}
+.node.off .nlabel{fill:var(--bad)}
+.node .nlabel{font:600 12.5px "IBM Plex Sans",Arial,sans-serif;fill:var(--ink);text-anchor:middle}
+.node .nsub{font:italic 11px "IBM Plex Sans",Arial,sans-serif;fill:var(--muted);text-anchor:middle}
+.node .ntag{font:600 9.5px "IBM Plex Mono",monospace;fill:var(--muted);text-anchor:end;letter-spacing:.05em}
+.edge{fill:none;stroke-width:2.2;transition:opacity .25s}
+.edge.dash{stroke-dasharray:7 6}
+.edge.run{stroke-dasharray:7 6;animation:march 1s linear infinite}
+@keyframes march{to{stroke-dashoffset:-26}}
+.elabel{font:500 10.5px "IBM Plex Mono",monospace;fill:var(--muted);paint-order:stroke;stroke:#fff;stroke-width:4px;stroke-linejoin:round;transition:opacity .25s}
+.dim{opacity:.12}
+.offnote{font:700 11px "IBM Plex Mono",monospace;fill:var(--bad)}
+@media (max-width:900px){main{grid-template-columns:1fr}aside{border-left:0;border-top:1px solid var(--line)}}

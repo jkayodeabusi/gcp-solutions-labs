@@ -14,6 +14,8 @@ setting on the assistant's backend. (The incident is a composite: every piece of
 
 ![The finished solution board from the episode](img/solution-board.png)
 
+**Architecture:** [interactive solution report](https://jkayodeabusi.github.io/gcp-solutions-labs/track1-networking-security/02-go-global-edge/architecture/solution-report.html) (play the request, step through the acts, break it, click any service) · [text diagram](architecture/diagram.md) · [written report](architecture/solution-report.md) · [design decision](architecture/adr-001-cache-mode-per-backend.md) · [threat notes](architecture/threat-notes.md)
+
 A retailer launches worldwide with an AI shopping assistant on GPUs in several regions.
 - **Act 1** gets shoppers to the right place: the name (Cloud Domains), the switchboard (Cloud DNS), one front door on
   every continent (the global load balancer), plug-ins for backends that aren't VMs (NEGs), and the motorway that

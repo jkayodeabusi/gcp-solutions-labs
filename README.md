@@ -33,7 +33,10 @@ Coming after Track 1.
   verify.md        how to prove it works, and the episode's break-it, reproduced safely
   terraform/       one deployment per lab (T1·01 has part-a/ and part-b/); T1·05 adds k8s/ for the cluster side
   img/             the solution board from the video, plus console screenshots
+  architecture/    interactive solution report, text diagram, written report, design decision, threat notes
 ```
+
+Every lab's `architecture/` folder is generated from one data file per lab by `python docs/report/build_reports.py` (the services table comes straight from the lab's README). The interactive reports use the shared engine in `docs/report/`.
 
 Start with [prerequisites](docs/prerequisites.md).
 

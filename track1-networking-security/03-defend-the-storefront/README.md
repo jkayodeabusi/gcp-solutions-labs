@@ -15,6 +15,8 @@ adapts. (The sale morning is a composite: every move in it is real.)
 
 ![The move list from the episode: every attack and the service that answers it](img/solution-board.png)
 
+**Architecture:** [interactive solution report](https://jkayodeabusi.github.io/gcp-solutions-labs/track1-networking-security/03-defend-the-storefront/architecture/solution-report.html) (play the request, step through the acts, break it, click any service) · [text diagram](architecture/diagram.md) · [written report](architecture/solution-report.md) · [design decision](architecture/adr-001-rate-limit-on-the-token.md) · [threat notes](architecture/threat-notes.md)
+
 Everything comes through one gate line: the global load balancer.
 - **Act 1** holds the door. Certificate Manager issues the certificate (the wax seal), so TLS ends at Google's edge and
   requests can be read. Cloud Armor checks each request against WAF rules and rate limits (the shield at the door).

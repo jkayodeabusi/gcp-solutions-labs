@@ -14,6 +14,8 @@ composite: every line in it is a real way this goes wrong.)
 
 ![The finished solution board from the episode](img/solution-board.png)
 
+**Architecture:** [interactive solution report](https://jkayodeabusi.github.io/gcp-solutions-labs/track1-networking-security/01-leave-the-data-centre/architecture/solution-report.html) (play the request, step through the acts, break it, click any service) · [text diagram](architecture/diagram.md) · [written report](architecture/solution-report.md) · [design decision](architecture/adr-001-private-google-access-explicit.md) · [threat notes](architecture/threat-notes.md)
+
 A logistics company moves 40 product teams into one Google Cloud organization.
 - **Act 1** builds the frame: a resource tree, policies that hold for everyone, one planned Shared VPC and a layered
   firewall.
