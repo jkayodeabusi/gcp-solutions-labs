@@ -1,4 +1,4 @@
-# T1·03 · Protect Websites and APIs from Attacks and Bots: Cloud Armor, Fraud Defense and Apigee
+# T1·03 · Protect Websites and APIs from Attacks and Bots Using Cloud Armor, Fraud Defense and Apigee
 
 **Solution report** · status: lab built · validated offline · not yet test-deployed · interactive version: [solution-report.html](https://jkayodeabusi.github.io/gcp-solutions-labs/track1-networking-security/03-defend-the-storefront/architecture/solution-report.html)
 

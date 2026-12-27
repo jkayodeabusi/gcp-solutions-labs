@@ -3,7 +3,7 @@ SHOP, BAD, LOGIN, API, LINK, CTL = "#2F6FA8", "#E0245E", "#6C5BB8", "#1F8A70", "
 LAB = {
     "code": "T1·03",
     "folder": "03-defend-the-storefront",
-    "title": "Protect Websites and APIs from Attacks and Bots: Cloud Armor, Fraud Defense and Apigee",
+    "title": "Protect Websites and APIs from Attacks and Bots Using Cloud Armor, Fraud Defense and Apigee",
     "summary": "Nine a.m., the holiday sale: forty thousand requests a second, then 2.1 million. Within the hour come a flood, bots "
                "buying the stock, stolen passwords, scrapers on the price API, and a poisoned link pasted into the AI shopping assistant. "
                "Six attacks, six answers, and the bots that walked under the limit.",

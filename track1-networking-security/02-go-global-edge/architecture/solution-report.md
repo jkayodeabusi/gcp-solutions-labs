@@ -1,4 +1,4 @@
-# T1·02 · Deliver a Global Website on Google Cloud: DNS, Load Balancing and Cloud CDN
+# T1·02 · Deliver a Global Website on Google Cloud Using Cloud DNS, Load Balancing and Cloud CDN
 
 **Solution report** · status: lab built · validated offline · not yet test-deployed · interactive version: [solution-report.html](https://jkayodeabusi.github.io/gcp-solutions-labs/track1-networking-security/02-go-global-edge/architecture/solution-report.html)
 

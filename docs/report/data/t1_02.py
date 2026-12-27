@@ -3,7 +3,7 @@ NAME, REQ, IMG, VID, BAD = "#7FB3D5", "#2F6FA8", "#1F8A70", "#6C5BB8", "#E0245E"
 LAB = {
     "code": "T1·02",
     "folder": "02-go-global-edge",
-    "title": "Deliver a Global Website on Google Cloud: DNS, Load Balancing and Cloud CDN",
+    "title": "Deliver a Global Website on Google Cloud Using Cloud DNS, Load Balancing and Cloud CDN",
     "summary": "A retailer launches worldwide with an AI shopping assistant on GPUs in several regions. At 3:07 a.m. a shopper in Lyon "
                "asked \"where's my order?\" and got someone else's order. The model and the database were fine: one Cloud CDN setting "
                "on the assistant's backend cached a private answer at the edge.",

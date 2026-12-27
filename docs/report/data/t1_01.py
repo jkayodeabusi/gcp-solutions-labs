@@ -3,7 +3,7 @@ HY, DATA, OUT, APP, BAD, GRD = "#2F6FA8", "#1F8A70", "#7FB3D5", "#6C5BB8", "#E02
 LAB = {
     "code": "T1·01",
     "folder": "01-leave-the-data-centre",
-    "title": "Build a Secure Google Cloud Network: Shared VPC, Firewall, Cloud NAT and Hybrid Connectivity",
+    "title": "Build a Secure Google Cloud Network Using Shared VPC, Firewall Policies, Cloud NAT and Hybrid Connectivity",
     "summary": "A logistics company moves 40 product teams into one Google Cloud organization. The night before peak season, an AI "
                "route-planning model sat on eight GPUs for nine hours doing nothing, because one subnet had Private Google Access off. "
                "Build the frame, connect the sites, and make the setting nobody noticed explicit.",

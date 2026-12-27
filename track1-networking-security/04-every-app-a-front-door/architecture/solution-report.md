@@ -1,4 +1,4 @@
-# T1·04 · Zero Trust Access to Internal Apps on Google Cloud: Identity-Aware Proxy and Privileged Access
+# T1·04 · Secure Access to Internal Apps with Zero Trust Using Identity-Aware Proxy and Privileged Access Manager
 
 **Solution report** · status: lab built 2026-12-16 · validated offline · not yet test-deployed · interactive version: [solution-report.html](https://jkayodeabusi.github.io/gcp-solutions-labs/track1-networking-security/04-every-app-a-front-door/architecture/solution-report.html)
 

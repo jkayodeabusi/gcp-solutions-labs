@@ -1,4 +1,4 @@
-# T1·05 Secure Service-to-Service Traffic on GKE: Service Mesh, mTLS and Authorization
+# T1·05 Secure Service-to-Service Traffic on GKE Using Cloud Service Mesh, mTLS and Authorization Policies
 
 **The story:** Who can unlock 2 million cars? Service-to-service security on GKE.
 
@@ -205,4 +205,4 @@ VMs.
 - Workload Identity Federation for GKE: <https://docs.cloud.google.com/kubernetes-engine/docs/concepts/workload-identity>
 - Controlling access to published services (PSC): <https://docs.cloud.google.com/vpc/docs/about-controlling-access-published-services>
 
-**Previous:** [T1·04 Zero Trust Access to Internal Apps on Google Cloud: Identity-Aware Proxy and Privileged Access](../04-every-app-a-front-door/): the same question, asked of people.
+**Previous:** [T1·04 Secure Access to Internal Apps with Zero Trust Using Identity-Aware Proxy and Privileged Access Manager](../04-every-app-a-front-door/): the same question, asked of people.

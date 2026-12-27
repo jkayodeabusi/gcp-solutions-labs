@@ -1,4 +1,4 @@
-# T1·05 · Secure Service-to-Service Traffic on GKE: Service Mesh, mTLS and Authorization
+# T1·05 · Secure Service-to-Service Traffic on GKE Using Cloud Service Mesh, mTLS and Authorization Policies
 
 **Solution report** · status: lab built 2026-12-16 · validated offline · not yet test-deployed · interactive version: [solution-report.html](https://jkayodeabusi.github.io/gcp-solutions-labs/track1-networking-security/05-who-can-unlock/architecture/solution-report.html)
 

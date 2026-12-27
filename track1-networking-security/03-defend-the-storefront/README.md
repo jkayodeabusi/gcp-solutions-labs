@@ -1,4 +1,4 @@
-# T1·03 Protect Websites and APIs from Attacks and Bots: Cloud Armor, Fraud Defense and Apigee
+# T1·03 Protect Websites and APIs from Attacks and Bots Using Cloud Armor, Fraud Defense and Apigee
 
 **The story:** Defend the storefront and its APIs: six attacks, six answers, and the bots that walked under the limit.
 
@@ -259,4 +259,4 @@ Then check for anything Terraform can't remove:
 - Apigee Advanced API Security: <https://docs.cloud.google.com/apigee/docs/api-security/security-scores>
 - Web Risk (Lookup vs Update API): <https://docs.cloud.google.com/web-risk/docs/overview>
 
-**Next:** [T1·04 Zero Trust Access to Internal Apps on Google Cloud: Identity-Aware Proxy and Privileged Access](../04-every-app-a-front-door/). Three thousand staff and contractors on laptops nobody manages.
+**Next:** [T1·04 Secure Access to Internal Apps with Zero Trust Using Identity-Aware Proxy and Privileged Access Manager](../04-every-app-a-front-door/). Three thousand staff and contractors on laptops nobody manages.

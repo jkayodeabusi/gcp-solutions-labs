@@ -3,7 +3,7 @@ OK, LT, AI, DATA, PART, BAD, CTL = "#2F6FA8", "#7FB3D5", "#6C5BB8", "#1F8A70", "
 LAB = {
     "code": "T1·05",
     "folder": "05-who-can-unlock",
-    "title": "Secure Service-to-Service Traffic on GKE: Service Mesh, mTLS and Authorization",
+    "title": "Secure Service-to-Service Traffic on GKE Using Cloud Service Mesh, mTLS and Authorization Policies",
     "summary": "A carmaker's connected-car platform runs 2 million cars on GKE with about 60 services and a new in-car AI assistant. "
                "A crafted message from one car broke telemetry, which had a valid mesh identity, and nothing said who may call unlock. "
                "Follow one request hop by hop and ask at every hop: who else is allowed?",

@@ -1,4 +1,4 @@
-# T1·04 Zero Trust Access to Internal Apps on Google Cloud: Identity-Aware Proxy and Privileged Access
+# T1·04 Secure Access to Internal Apps with Zero Trust Using Identity-Aware Proxy and Privileged Access Manager
 
 **The story:** Every app a front door: zero trust for 340 AI-built apps.
 
@@ -226,5 +226,5 @@ What keeps billing if left behind: the Managed AD domain (per hour) and the VM (
 - OS Login: <https://docs.cloud.google.com/compute/docs/oslogin>
 - Privileged Access Manager: <https://docs.cloud.google.com/iam/docs/pam-overview>
 
-**Next:** [T1·05 Secure Service-to-Service Traffic on GKE: Service Mesh, mTLS and Authorization](../05-who-can-unlock/): the same idea, one level down. People got a
+**Next:** [T1·05 Secure Service-to-Service Traffic on GKE Using Cloud Service Mesh, mTLS and Authorization Policies](../05-who-can-unlock/): the same idea, one level down. People got a
 front door. Now the services inside a GKE platform have to prove who they are to each other.

@@ -1,4 +1,4 @@
-# T1·01 · Build a Secure Google Cloud Network: Shared VPC, Firewall, Cloud NAT and Hybrid Connectivity
+# T1·01 · Build a Secure Google Cloud Network Using Shared VPC, Firewall Policies, Cloud NAT and Hybrid Connectivity
 
 **Solution report** · status: lab built · validated offline · not yet test-deployed · interactive version: [solution-report.html](https://jkayodeabusi.github.io/gcp-solutions-labs/track1-networking-security/01-leave-the-data-centre/architecture/solution-report.html)
 

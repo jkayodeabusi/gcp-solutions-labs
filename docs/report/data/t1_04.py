@@ -3,7 +3,7 @@ OK, LT, AD, BAD, GRD = "#2F6FA8", "#7FB3D5", "#0B1F3A", "#E0245E", "#9AA7B6"
 LAB = {
     "code": "T1·04",
     "folder": "04-every-app-a-front-door",
-    "title": "Zero Trust Access to Internal Apps on Google Cloud: Identity-Aware Proxy and Privileged Access",
+    "title": "Secure Access to Internal Apps with Zero Trust Using Identity-Aware Proxy and Privileged Access Manager",
     "summary": "A construction and engineering group's staff built 340 apps with AI. One invoice app went live with public access, "
                "and an attacker's AI agent approved 37 fake invoices (£214,000). Every app gets the same front door: "
                "Identity-Aware Proxy, backed by who you are, what you hold and what you're on.",
