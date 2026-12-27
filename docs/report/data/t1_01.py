@@ -3,7 +3,7 @@ HY, DATA, OUT, APP, BAD, GRD = "#2F6FA8", "#1F8A70", "#7FB3D5", "#6C5BB8", "#E02
 LAB = {
     "code": "T1·01",
     "folder": "01-leave-the-data-centre",
-    "title": "Landing zone and hybrid networking on Google Cloud: leave the data centre",
+    "title": "Build a Secure Google Cloud Network: Shared VPC, Firewall, Cloud NAT and Hybrid Connectivity",
     "summary": "A logistics company moves 40 product teams into one Google Cloud organization. The night before peak season, an AI "
                "route-planning model sat on eight GPUs for nine hours doing nothing, because one subnet had Private Google Access off. "
                "Build the frame, connect the sites, and make the setting nobody noticed explicit.",
@@ -12,7 +12,7 @@ LAB = {
     "problem": "A GPU training job on internal-only VMs couldn't read its dataset from Cloud Storage: Private Google Access was off on the new subnet. In dev, NAT had been quietly doing that job",
     "must": "Every team lands in one governed tree; no public IPs; warehouses and depots reach the cloud privately; the GPUs reach Google APIs with no internet path; prod and non-prod stay apart",
     "shape": "Build forward, act by act, then the night it broke",
-    "episode": "T1·01 Leave the data centre · Track 1 · Networking & Security",
+    "episode": "T1·01 · Story: Leave the data centre · Track 1 · Networking & Security",
     "scenario": "Forty product teams, each used to its own corner of a data centre, move into one Google Cloud organization. "
                 "Act 1 builds the frame: a resource tree, policies that hold for everyone, one planned Shared VPC and a layered firewall. "
                 "Act 2 connects it: routes from the warehouses over BGP, NAT for the few apps that need the internet, Private Google Access for the GPUs, "

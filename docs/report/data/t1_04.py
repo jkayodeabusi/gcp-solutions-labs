@@ -3,7 +3,7 @@ OK, LT, AD, BAD, GRD = "#2F6FA8", "#7FB3D5", "#0B1F3A", "#E0245E", "#9AA7B6"
 LAB = {
     "code": "T1·04",
     "folder": "04-every-app-a-front-door",
-    "title": "Zero Trust on Google Cloud: securing AI-built apps with IAP",
+    "title": "Zero Trust Access to Internal Apps on Google Cloud: Identity-Aware Proxy and Privileged Access",
     "summary": "A construction and engineering group's staff built 340 apps with AI. One invoice app went live with public access, "
                "and an attacker's AI agent approved 37 fake invoices (£214,000). Every app gets the same front door: "
                "Identity-Aware Proxy, backed by who you are, what you hold and what you're on.",
@@ -12,7 +12,7 @@ LAB = {
     "problem": "Staff built 340 apps with AI in six months. An invoice-approval app went live with public access outside the governed folder; an AI agent found its link in a stolen subcontractor mailbox and approved 37 fake invoices",
     "must": "Staff keep building apps; subcontractors keep their own sign-in; nobody reaches an app without proving who they are, what they hold and what they're on; admin rights exist only for the job",
     "shape": "You're the architect: six forks on the decision path",
-    "episode": "T1·04 Every app a front door · Track 1 · Networking & Security",
+    "episode": "T1·04 · Story: Every app a front door · Track 1 · Networking & Security",
     "scenario": "The construction group didn't ban AI-built apps; the business backed them. But every one of the 340 was its own front door. "
                 "The invoice-approval app was deployed in a project outside the governed folder, with public access, so it never asked who was there. "
                 "An attacker broke into one subcontractor's mailbox, and an AI agent read two years of mail, found the app's link and filled in the form 37 times. "

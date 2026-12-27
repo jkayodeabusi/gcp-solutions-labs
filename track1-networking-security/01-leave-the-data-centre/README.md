@@ -1,4 +1,6 @@
-# T1·01 Leave the data centre: build a Google Cloud landing network
+# T1·01 Build a Secure Google Cloud Network: Shared VPC, Firewall, Cloud NAT and Hybrid Connectivity
+
+**The story:** Leave the data centre: build a Google Cloud landing network.
 
 Track 1 · Networking & Security · Episode 1 of 10 · SecureTechWithJKA
 
@@ -322,5 +324,5 @@ Both break-its are in [`verify.md`](verify.md) and run in your lab project only:
 - HA VPN topologies: <https://docs.cloud.google.com/network-connectivity/docs/vpn/concepts/topologies>
 - NCC topologies: <https://docs.cloud.google.com/network-connectivity/docs/network-connectivity-center/concepts/connectivity-topologies>
 
-**Next: T1·02.** A retailer launches an AI shopping assistant on three continents. We have to get every user to the
+**Next:** [T1·02 Deliver a Global Website on Google Cloud: DNS, Load Balancing and Cloud CDN](../02-go-global-edge/). A retailer launches an AI shopping assistant on three continents. We have to get every user to the
 nearest GPU fast, without caching one person's answer and serving it to someone else.

@@ -1,4 +1,4 @@
-# T1·04 · Zero Trust on Google Cloud: securing AI-built apps with IAP
+# T1·04 · Zero Trust Access to Internal Apps on Google Cloud: Identity-Aware Proxy and Privileged Access
 
 **Solution report** · status: lab built 2026-12-16 · validated offline · not yet test-deployed · interactive version: [solution-report.html](https://jkayodeabusi.github.io/gcp-solutions-labs/track1-networking-security/04-every-app-a-front-door/architecture/solution-report.html)
 
@@ -8,7 +8,7 @@
 | **The problem** | Staff built 340 apps with AI in six months. An invoice-approval app went live with public access outside the governed folder; an AI agent found its link in a stolen subcontractor mailbox and approved 37 fake invoices |
 | **What must stay true** | Staff keep building apps; subcontractors keep their own sign-in; nobody reaches an app without proving who they are, what they hold and what they're on; admin rights exist only for the job |
 | **Story shape** | You're the architect: six forks on the decision path |
-| **Episode** | T1·04 Every app a front door · Track 1 · Networking & Security |
+| **Episode** | T1·04 · Story: Every app a front door · Track 1 · Networking & Security |
 
 ---
 

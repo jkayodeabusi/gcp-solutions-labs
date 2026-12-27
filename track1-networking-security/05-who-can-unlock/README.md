@@ -1,4 +1,6 @@
-# T1·05 Who can unlock 2 million cars? Service-to-service security on GKE
+# T1·05 Secure Service-to-Service Traffic on GKE: Service Mesh, mTLS and Authorization
+
+**The story:** Who can unlock 2 million cars? Service-to-service security on GKE.
 
 Track 1 · Networking & Security · Episode 5 of 10 · SecureTechWithJKA
 
@@ -203,4 +205,4 @@ VMs.
 - Workload Identity Federation for GKE: <https://docs.cloud.google.com/kubernetes-engine/docs/concepts/workload-identity>
 - Controlling access to published services (PSC): <https://docs.cloud.google.com/vpc/docs/about-controlling-access-published-services>
 
-**Previous:** [T1·04 Every app a front door](../04-every-app-a-front-door/): the same question, asked of people.
+**Previous:** [T1·04 Zero Trust Access to Internal Apps on Google Cloud: Identity-Aware Proxy and Privileged Access](../04-every-app-a-front-door/): the same question, asked of people.

@@ -3,7 +3,7 @@ SHOP, BAD, LOGIN, API, LINK, CTL = "#2F6FA8", "#E0245E", "#6C5BB8", "#1F8A70", "
 LAB = {
     "code": "T1·03",
     "folder": "03-defend-the-storefront",
-    "title": "Cloud Armor, Fraud Defense and API security: defend the storefront against human and non-human abusers",
+    "title": "Protect Websites and APIs from Attacks and Bots: Cloud Armor, Fraud Defense and Apigee",
     "summary": "Nine a.m., the holiday sale: forty thousand requests a second, then 2.1 million. Within the hour come a flood, bots "
                "buying the stock, stolen passwords, scrapers on the price API, and a poisoned link pasted into the AI shopping assistant. "
                "Six attacks, six answers, and the bots that walked under the limit.",
@@ -12,7 +12,7 @@ LAB = {
     "problem": "Bots spread across thousands of home connections stayed under every per-IP limit at checkout and bought the stock",
     "must": "Real shoppers buy; floods, bots, stolen passwords and scrapers don't; the assistant never follows a dangerous link; every new rule is watched before it blocks",
     "shape": "Red vs Blue: the attacker moves, Google Cloud answers, the attacker adapts",
-    "episode": "T1·03 Defend the storefront and its APIs · Track 1 · Networking & Security",
+    "episode": "T1·03 · Story: Defend the storefront and its APIs · Track 1 · Networking & Security",
     "scenario": "The sale opens and the attacks arrive in waves. Each one gets an answer at the one gate every request passes, the global load balancer, or in the rooms behind it. "
                 "Certificate Manager lets the gate read the traffic; Cloud Armor checks every request; Adaptive Protection spots the flood that blends in; "
                 "Fraud Defense scores every visitor and Cloud Armor reads that score inline. Identity Platform guards sign-in, Apigee watches the price API, and Web Risk checks links before the assistant touches them. "

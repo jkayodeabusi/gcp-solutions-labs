@@ -1,4 +1,4 @@
-# T1·01 · Landing zone and hybrid networking on Google Cloud: leave the data centre
+# T1·01 · Build a Secure Google Cloud Network: Shared VPC, Firewall, Cloud NAT and Hybrid Connectivity
 
 **Solution report** · status: lab built · validated offline · not yet test-deployed · interactive version: [solution-report.html](https://jkayodeabusi.github.io/gcp-solutions-labs/track1-networking-security/01-leave-the-data-centre/architecture/solution-report.html)
 
@@ -8,7 +8,7 @@
 | **The problem** | A GPU training job on internal-only VMs couldn't read its dataset from Cloud Storage: Private Google Access was off on the new subnet. In dev, NAT had been quietly doing that job |
 | **What must stay true** | Every team lands in one governed tree; no public IPs; warehouses and depots reach the cloud privately; the GPUs reach Google APIs with no internet path; prod and non-prod stay apart |
 | **Story shape** | Build forward, act by act, then the night it broke |
-| **Episode** | T1·01 Leave the data centre · Track 1 · Networking & Security |
+| **Episode** | T1·01 · Story: Leave the data centre · Track 1 · Networking & Security |
 
 ---
 

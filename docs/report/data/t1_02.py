@@ -3,7 +3,7 @@ NAME, REQ, IMG, VID, BAD = "#7FB3D5", "#2F6FA8", "#1F8A70", "#6C5BB8", "#E0245E"
 LAB = {
     "code": "T1·02",
     "folder": "02-go-global-edge",
-    "title": "Global load balancing and CDN on Google Cloud: go global and deliver at the edge",
+    "title": "Deliver a Global Website on Google Cloud: DNS, Load Balancing and Cloud CDN",
     "summary": "A retailer launches worldwide with an AI shopping assistant on GPUs in several regions. At 3:07 a.m. a shopper in Lyon "
                "asked \"where's my order?\" and got someone else's order. The model and the database were fine: one Cloud CDN setting "
                "on the assistant's backend cached a private answer at the edge.",
@@ -12,7 +12,7 @@ LAB = {
     "problem": "Cloud CDN with FORCE_CACHE_ALL on the assistant's backend served one shopper's private answer to the next shopper who asked the same URL",
     "must": "Shoppers everywhere reach the nearest healthy region with GPU room; photos and video come from the edge; only verified requests reach a GPU; private answers are never cached",
     "shape": "Build forward: one front door on every continent, then the night it leaked",
-    "episode": "T1·02 Go global and deliver at the edge · Track 1 · Networking & Security",
+    "episode": "T1·02 · Story: Go global and deliver at the edge · Track 1 · Networking & Security",
     "scenario": "The retailer's launch has to work on every continent at once: a name shoppers can find, one front door that sends each of them to the nearest region with GPU room, "
                 "photos and video served from Google's edge, and a check at the door so junk never reaches a GPU. "
                 "It worked, until someone turned on Cloud CDN for the AI assistant's backend with FORCE_CACHE_ALL to cut latency. "

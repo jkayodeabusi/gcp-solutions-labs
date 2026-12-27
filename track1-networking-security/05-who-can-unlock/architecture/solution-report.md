@@ -1,4 +1,4 @@
-# T1·05 · GKE service-to-service security: who can unlock 2 million cars?
+# T1·05 · Secure Service-to-Service Traffic on GKE: Service Mesh, mTLS and Authorization
 
 **Solution report** · status: lab built 2026-12-16 · validated offline · not yet test-deployed · interactive version: [solution-report.html](https://jkayodeabusi.github.io/gcp-solutions-labs/track1-networking-security/05-who-can-unlock/architecture/solution-report.html)
 
@@ -8,7 +8,7 @@
 | **The problem** | A compromised telemetry service, holding a perfectly valid mesh certificate, called unlock because no authorization policy said who may |
 | **What must stay true** | Drivers unlock their own car in seconds; the assistant may ask, never act; a slow AI tool can't take the platform down; partners see one service, not the platform; no key files anywhere |
 | **Story shape** | Follow the packet: one request, hop by hop |
-| **Episode** | T1·05 Who can unlock · Track 1 · Networking & Security |
+| **Episode** | T1·05 · Story: Who can unlock 2 million cars? · Track 1 · Networking & Security |
 
 ---
 

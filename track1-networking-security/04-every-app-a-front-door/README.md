@@ -1,4 +1,6 @@
-# T1·04 Every app a front door: zero trust for 340 AI-built apps
+# T1·04 Zero Trust Access to Internal Apps on Google Cloud: Identity-Aware Proxy and Privileged Access
+
+**The story:** Every app a front door: zero trust for 340 AI-built apps.
 
 Track 1 · Networking & Security · Episode 4 of 10 · SecureTechWithJKA
 
@@ -224,5 +226,5 @@ What keeps billing if left behind: the Managed AD domain (per hour) and the VM (
 - OS Login: <https://docs.cloud.google.com/compute/docs/oslogin>
 - Privileged Access Manager: <https://docs.cloud.google.com/iam/docs/pam-overview>
 
-**Next:** [T1·05 Who can unlock 2 million cars?](../05-who-can-unlock/): the same idea, one level down. People got a
+**Next:** [T1·05 Secure Service-to-Service Traffic on GKE: Service Mesh, mTLS and Authorization](../05-who-can-unlock/): the same idea, one level down. People got a
 front door. Now the services inside a GKE platform have to prove who they are to each other.

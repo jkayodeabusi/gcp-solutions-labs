@@ -3,7 +3,7 @@ OK, LT, AI, DATA, PART, BAD, CTL = "#2F6FA8", "#7FB3D5", "#6C5BB8", "#1F8A70", "
 LAB = {
     "code": "T1·05",
     "folder": "05-who-can-unlock",
-    "title": "GKE service-to-service security: who can unlock 2 million cars?",
+    "title": "Secure Service-to-Service Traffic on GKE: Service Mesh, mTLS and Authorization",
     "summary": "A carmaker's connected-car platform runs 2 million cars on GKE with about 60 services and a new in-car AI assistant. "
                "A crafted message from one car broke telemetry, which had a valid mesh identity, and nothing said who may call unlock. "
                "Follow one request hop by hop and ask at every hop: who else is allowed?",
@@ -12,7 +12,7 @@ LAB = {
     "problem": "A compromised telemetry service, holding a perfectly valid mesh certificate, called unlock because no authorization policy said who may",
     "must": "Drivers unlock their own car in seconds; the assistant may ask, never act; a slow AI tool can't take the platform down; partners see one service, not the platform; no key files anywhere",
     "shape": "Follow the packet: one request, hop by hop",
-    "episode": "T1·05 Who can unlock · Track 1 · Networking & Security",
+    "episode": "T1·05 · Story: Who can unlock 2 million cars? · Track 1 · Networking & Security",
     "scenario": "At 23:47 a car unlocks itself with nobody near it, then another. The platform had mTLS on. Every call was encrypted and every caller had a certificate. "
                 "A crafted message from one car broke the telemetry service, and telemetry could call unlock because nothing said it couldn't. "
                 "Encrypted isn't the same as allowed. The solution follows a driver's unlock through the platform and adds, at every hop, the control that answers *who else is allowed?*",

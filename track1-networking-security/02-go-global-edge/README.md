@@ -1,4 +1,6 @@
-# T1·02 Go global and deliver at the edge: one front door for every continent, and the cache setting that leaked
+# T1·02 Deliver a Global Website on Google Cloud: DNS, Load Balancing and Cloud CDN
+
+**The story:** Go global and deliver at the edge: one front door for every continent, and the cache setting that leaked.
 
 Track 1 · Networking & Security · Episode 2 of 10 · SecureTechWithJKA
 
@@ -269,4 +271,4 @@ Then check for anything Terraform can't remove:
 - CDN Interconnect: <https://docs.cloud.google.com/network-connectivity/docs/cdn-interconnect>
   - Price update: <https://cloud.google.com/network-connectivity/interconnect-pricing-update-notice>
 
-**Next:** T1·03 Defend the storefront and its APIs: bots, a layer-7 flood and scrapers on the product API.
+**Next:** [T1·03 Protect Websites and APIs from Attacks and Bots: Cloud Armor, Fraud Defense and Apigee](../03-defend-the-storefront/). Bots, a layer-7 flood and scrapers on the product API.

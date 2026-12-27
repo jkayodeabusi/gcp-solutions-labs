@@ -1,4 +1,4 @@
-# T1·03 · Cloud Armor, Fraud Defense and API security: defend the storefront against human and non-human abusers
+# T1·03 · Protect Websites and APIs from Attacks and Bots: Cloud Armor, Fraud Defense and Apigee
 
 **Solution report** · status: lab built · validated offline · not yet test-deployed · interactive version: [solution-report.html](https://jkayodeabusi.github.io/gcp-solutions-labs/track1-networking-security/03-defend-the-storefront/architecture/solution-report.html)
 
@@ -8,7 +8,7 @@
 | **The problem** | Bots spread across thousands of home connections stayed under every per-IP limit at checkout and bought the stock |
 | **What must stay true** | Real shoppers buy; floods, bots, stolen passwords and scrapers don't; the assistant never follows a dangerous link; every new rule is watched before it blocks |
 | **Story shape** | Red vs Blue: the attacker moves, Google Cloud answers, the attacker adapts |
-| **Episode** | T1·03 Defend the storefront and its APIs · Track 1 · Networking & Security |
+| **Episode** | T1·03 · Story: Defend the storefront and its APIs · Track 1 · Networking & Security |
 
 ---
 

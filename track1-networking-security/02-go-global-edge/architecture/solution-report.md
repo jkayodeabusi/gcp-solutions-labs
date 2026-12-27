@@ -1,4 +1,4 @@
-# T1·02 · Global load balancing and CDN on Google Cloud: go global and deliver at the edge
+# T1·02 · Deliver a Global Website on Google Cloud: DNS, Load Balancing and Cloud CDN
 
 **Solution report** · status: lab built · validated offline · not yet test-deployed · interactive version: [solution-report.html](https://jkayodeabusi.github.io/gcp-solutions-labs/track1-networking-security/02-go-global-edge/architecture/solution-report.html)
 
@@ -8,7 +8,7 @@
 | **The problem** | Cloud CDN with FORCE_CACHE_ALL on the assistant's backend served one shopper's private answer to the next shopper who asked the same URL |
 | **What must stay true** | Shoppers everywhere reach the nearest healthy region with GPU room; photos and video come from the edge; only verified requests reach a GPU; private answers are never cached |
 | **Story shape** | Build forward: one front door on every continent, then the night it leaked |
-| **Episode** | T1·02 Go global and deliver at the edge · Track 1 · Networking & Security |
+| **Episode** | T1·02 · Story: Go global and deliver at the edge · Track 1 · Networking & Security |
 
 ---
 
